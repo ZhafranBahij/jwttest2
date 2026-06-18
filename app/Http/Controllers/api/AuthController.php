@@ -32,9 +32,7 @@ class AuthController extends Controller
      */
     public function me()
     {
-        $userData = auth()->payload();
-
-        return response()->json($userData);
+        return response()->json(auth()->user());
     }
 
     /**
